@@ -1,17 +1,21 @@
-# nexcart
+# Flutter E-Commerce App
 
-A new Flutter project.
+A modern e-commerce mobile application developed using Flutter with REST API integration and responsive UI.
 
-## Getting Started
+## Features
+- User Authentication
+- Product Listing
+- Category-wise Products
+- Add to Cart
+- Order Placement
+- Order Tracking
+- Profile Management
+- Admin Screens
+- Responsive UI
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+- Flutter
+- Dart
+- REST APIs
+- external packages 
+- Animated Ui
